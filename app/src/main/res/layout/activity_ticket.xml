@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ECECEC">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- MARCA DE AGUA -->
+
+        <ImageView
+            android:id="@+id/imgMarcaAgua"
+            android:layout_width="260dp"
+            android:layout_height="260dp"
+            android:src="@drawable/logo"
+            android:alpha="0.08"
+            android:layout_gravity="center"
+            android:layout_marginTop="320dp" />
+
+        <!-- CONTENIDO -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <!-- TITULO -->
+            <TextView
+                android:id="@+id/txtTituloTicket"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pixel Cream"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#7B2CBF"
+                android:fontFamily="@font/pressstart2pregular"
+                android:layout_gravity="center"
+                android:layout_marginTop="25dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TICKET DE COMPRA"
+                android:textSize="16sp"
+                android:textColor="#BDB7C4"
+                android:fontFamily="@font/pressstart2pregular"
+                android:layout_gravity="center"
+                android:layout_marginTop="18dp"/>
+
+            <!-- NUMERO PEDIDO -->
+            <TextView
+                android:id="@+id/txtNumeroPedido"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pedido #190879"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#BDB7C4"
+                android:fontFamily="@font/pressstart2pregular"
+                android:layout_gravity="center"
+                android:layout_marginTop="35dp"
+                android:layout_marginBottom="25dp"/>
+
+            <!-- LINEA -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="#CFCFCF"
+                android:layout_marginBottom="28dp"/>
+
+            <!-- PRODUCTOS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PRODUCTOS"
+                android:textSize="16sp"
+                android:textColor="#BDB7C4"
+                android:fontFamily="@font/pressstart2pregular"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--------------------"
+                android:textColor="#BDB7C4"
+                android:textSize="14sp"
+                android:fontFamily="@font/pressstart2pregular"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- LISTA -->
+            <TextView
+                android:id="@+id/txtProductosTicket"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Producto x1 = $30"
+                android:textSize="15sp"
+                android:textColor="#BDB7C4"
+                android:fontFamily="@font/pressstart2pregular"
+                android:lineSpacingExtra="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--------------------"
+                android:textColor="#BDB7C4"
+                android:textSize="14sp"
+                android:fontFamily="@font/pressstart2pregular"
+                android:layout_marginTop="20dp"/>
+
+            <!-- ESPACIO -->
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="250dp"/>
+
+            <!-- QR -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recoge tus productos\ncon el siguiente QR"
+                android:textAlignment="center"
+                android:textColor="#BDB7C4"
+                android:textSize="14sp"
+                android:fontFamily="@font/pressstart2pregular"
+                android:layout_gravity="center"
+                android:layout_marginBottom="20dp"/>
+
+            <ImageView
+                android:id="@+id/imgQR"
+                android:layout_width="220dp"
+                android:layout_height="220dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="35dp"/>
+
+            <!-- LINEA -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="#CFCFCF"
+                android:layout_marginBottom="25dp"/>
+
+            <!-- GRACIAS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="¡Gracias por tu compra!"
+                android:textSize="14sp"
+                android:textColor="#BDB7C4"
+                android:fontFamily="@font/pressstart2pregular"
+                android:layout_gravity="center"
+                android:layout_marginTop="35dp"
+                android:layout_marginBottom="25dp"/>
+
+            <!-- BOTON VOLVER -->
+            <Button
+                android:id="@+id/btnVolverInicio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="VOLVER AL INICIO"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:fontFamily="@font/pressstart2pregular"
+                android:backgroundTint="#7B2CBF"
+                android:layout_marginTop="25dp"
+                android:layout_marginBottom="30dp"/>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</ScrollView>
